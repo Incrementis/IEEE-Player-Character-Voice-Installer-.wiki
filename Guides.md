@@ -81,6 +81,12 @@ _IEEE PCVI_, short for "_Infinity Engine Enhanced Edition Player-Character-Voice
 ![Missing Figure1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure1.png)
 
 
+### Key Features
+* Installs pre-made sound files for player character voices.
+* Optionally scans "_dialog.tlk_" with the installed soundset and automatically repairs any incompatible "_strref_" entries, ensuring seamless integration with the selected voice pack.
+* Serves as a template for creating custom player character voice sets.
+* Requires minimal coding knowledge
+
 
 
 
