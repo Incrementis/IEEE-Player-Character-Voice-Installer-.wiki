@@ -62,7 +62,7 @@ Klicke Sie auf die Flagge, um die deutsche Beschreibung zu lesen:
    * ...\vox\en_US\sound
    * ...\vox\de_DE\wav
    * ...\vox\de_DE\sound
-* README.md
+* `README.md`
 * You can delete every file in the guide folder and replace it with your own guide(s) 
 
 **Note:** This quick guide assumes basic familiarity with modding tools and concepts, particularly the WeiDU installer.
