@@ -175,7 +175,7 @@ The reason for this restriction is to prevent [duplication](https://github.com/I
 ![Missing Figure5](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure5.png)
 
 ##### 5.2 Automatic Distribution
-The script handles distributing files to sound and wav subfolders within each language folder.
+The script handles distributing files to `sound` and `wav` subfolders within each language folder.
 * **sound:** Files with official postfixes.
 * **wav:** Files with unofficial postfixes.
 * **Code:** The script also generates new WeiDU code files for further integration.
@@ -516,63 +516,67 @@ Basename 1 | Basename 2 | Condition
 Der Grund für diese Einschränkung besteht darin, [Duplikate](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1#issuecomment-1774173620) im Soundanpassungsmenü des Spiels zu verhindern.
 
 #### 5. Sounddateien verschieben und organisieren
-##### 5.1 Dateien kopiere 
-* Once you've renamed your sound files, move them to the appropriate language folder within the  `...\vox` directory.
-* **Example:** German files go to `...\vox\de_DE`, English files go to `...\vox\en_US` (see next image below for a visual example).
+##### 5.1 Dateien kopieren 
+* Nachdem Sie Ihre Sounddateien umbenannt haben, verschieben Sie sie in den entsprechenden Sprachordner im Verzeichnis `...\vox`.
+* **Beispiel:** Deutsche Dateien gehen in den `...\vox\de_DE` Ordner, englische Dateien gehen in den `...\vox\en_US` Ordner(siehe Bild unten für ein visuelles Beispiel).
 
 ![Missing Figure5](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure5.png)
 
-##### 5.2 Automatic Distribution
-The script handles distributing files to sound and wav subfolders within each language folder.
-* **sound:** Files with official postfixes.
-* **wav:** Files with unofficial postfixes.
-* **Code:** The script also generates new WeiDU code files for further integration.
+##### 5.2 Automatische Verteilung
+Das Skript verwaltet die Verteilung von Dateien an `sound `und `wav` Unterordner in jedem Sprachordner.
+* **Sound:** Dateien mit offiziellen Postfixes.
+* **wav:** Dateien mit inoffiziellen Postfixes.
+* **Code:** Das Skript generiert auch neue WeiDU-Codedateien für die weitere Integration.
 
-Before proceeding, you need to edit the `Create_and_Distribute.bat` file:
-1. Use a code editor like [Notepad++](https://notepad-plus-plus.org/downloads/) to open the file.
-2. Find the section labeled `INIT Soundset File Names` (see next image below for an example).
+Bevor Sie fortfahren, müssen Sie die Datei `Create_and_Distribute.bat` bearbeiten:
+1. Verwenden Sie einen Code-Editor wie [Notepad++](https://notepad-plus-plus.org/downloads/) , um die Datei zu öffnen.
+2. Suchen Sie den Abschnitt mit der Bezeichnung `INIT Soundset File Name`s (siehe Abb6 für ein Beispiel).
 
 ![Missing Figure6](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure6.png)
 
-3. Replace `!_DEMO` with your desired base name.
-4. For multiple base names, add additional lines following the format `Set soundsetName[x]=<base name>`, where x is the index number (1 for the second name, etc.). Refer to next image below for an example of how the configuration should look with two base names.
+3. Ersetzen Sie `!_DEMO` durch den gewünschten Basisnamen.
+
+4. Fügen Sie für mehrere Basisnamen zusätzliche Zeilen hinzu, die dem Format folgen `Set soundsetName[x]=<base name>`, wobei x die Indexnummer ist (1 für den zweiten Namen usw.). 
+Im unteren Bild finden Sie ein Beispiel dafür, wie die Konfiguration mit zwei Basisnamen aussehen sollte.
 
 ![Missing Figure7](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure7.png)
 
-5. Find the section labeled `INIT Languages` (see next image below for an example).
+5. Suchen Sie den Abschnitt mit der Bezeichnung `INIT Languages`(siehe Bild unten für ein Beispiel).
 
 ![Missing Figure8](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure8.png)
 
-6. Replace en_US with your desired language code. For example, use de_DE for German. If your custom voices support multiple languages, add new lines below the first one following the same format `Set languages[x]=<language code>` where x is the index number starting from 1 for the second language. 
-For example(see next image below), to add German, you would include the line `Set languages[1]=de_DE`.
+6. Ersetzen Sie `en_US` durch den gewünschten Sprachcode. 
+Verwenden Sie beispielsweise `de_DE` für Deutsch. 
+Wenn Ihre benutzerdefinierten Stimmen mehrere Sprachen unterstützen, fügen Sie unter der ersten Zeile neue Zeilen im gleichen Format `Set languages[x]=<language code>` hinzu, wobei x die Indexnummer beginnend bei 1 für die zweite Sprache ist.
+Um beispielsweise Deutsch hinzuzufügen (siehe Bild unten), würden Sie die Zeile `Set language[1]=de_DE` einfügen.
 
 ![Missing Figure9](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure9.png)
 
-7. Refer to the `README.md` file or [online resources](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/blob/main/README.md) for a list of supported languages.
+7. Eine Liste der unterstützten Sprachen finden Sie in der Datei `README.md` oder in [Online-Ressourcen](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/blob/main/README.md).
 
-8. Find the section labeled `INIT Soundset Custom Names` (see next image below for an example).
+8. Suchen Sie den Abschnitt mit der Bezeichnung `Init Soundset Custom Names` (siehe Bild unten für ein Beispiel).
 
 ![Missing Figure10](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure10.png)
 
-9. This section explains how to define the names displayed for your custom voices in the character customization menu (see next image below for an example with two voices).
+9. In diesem Abschnitt wird erklärt, wie Sie die Namen definieren, die für Ihre benutzerdefinierten Stimmen im Charakteranpassungsmenü angezeigt werden (siehe Bild unten für ein Beispiel mit zwei Stimmen).
 
 ![Missing Figure11](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure11.png)
 
-10. Use the following format to set custom voice names for each language:
+10. Verwenden Sie das folgende Format, um benutzerdefinierte Stimmennamen für jede Sprache festzulegen:
 
 `Set <language code>[x]=<custom voice name>`
-* `<language code>`: Replace with the appropriate code (e.g., `en_US` for English, `de_DE` for German).
-* `x`: The index value representing the voice number in the menu (0 for the first, 1 for the second, etc.).
-* `<custom voice name>`: The desired name for the voice in that language.
+* `<language code>`: Ersetzen Sie ihn durch den entsprechenden Code (z. B. `en_US` für Englisch, `de_DE` für Deutsch).
+* `x`: Der Indexwert, der die Stimmennummer im Menü darstellt (0 für die erste, 1 für die zweite usw.).
+* `<custom voice name>`: Der gewünschte Name für die Stimme in dieser Sprache.
 
-11. Refer to next image below for an example of how to configure names for two custom voices in both English and German.
+11. Im nächsten Bild finden Sie ein Beispiel für die Konfiguration von Namen für zwei benutzerdefinierte Stimmen in Englisch und Deutsch.
 
 ![Missing Figure12](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure12.png)
 
-* The index value x starts at 0 and increments by 1 for each voice within a language.
-* Ensure the number of voice names matches the number of custom voices you have created.
+* Der Indexwert x beginnt bei 0 und erhöht sich für jede Stimme innerhalb einer Sprache um 1.
+* Stellen Sie sicher, dass die Anzahl der Stimmennamen mit der Anzahl der von Ihnen erstellten benutzerdefinierten Stimmen übereinstimmt.
 
-12. Save changes to `Create_and_Distribute.bat`.
+12. Speichern Sie die Änderungen an `Create_and_Distribute.bat`.
 
 
 #### 6. Building the Mod
