@@ -298,6 +298,22 @@ See next image below for language areas(e.g., delete A or B or keep them both).
 * `README.md`
 * You can delete every file in the guide folder and replace it with your own guide(s) 
 
+#### 8. Testing your Mod
+##### 8.1 Installing Your Mod
+* Move your entire mod folder (example in next image below) into your main game directory.
+* Locate the file named `setup-Your_Mod_Name.exe` inside your copied mod folder (e.g., renamed in next image below to `setup-Demo_SoD.exe`). Copy this file directly into your main game directory and then run it. This will initiate the mod installation.
+
+![Missing Figure18](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure18.png)
+
+##### 8.2 TLK Repair (Optional)
+This step is only required if you've manually edited text in `InitAllSlotNumbers.tpa` outside of this guide (e.g., correcting typos). Skip it for your first installation (see example in next image below).
+
+**Image:** _Press „n“ for not to repair_
+
+![Missing Figure19](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure19.png)
+
+
+
 
 ***
 Click on the flag to read the English description: 
