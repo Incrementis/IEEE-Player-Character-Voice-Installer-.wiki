@@ -167,12 +167,38 @@ Basename 1 | Basename 2 | Condition
 
 The reason for this restriction is to prevent [duplication](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1#issuecomment-1774173620) in the game's sound customization menu.
 
+#### 5. Moving and Organizing Sound Files
+##### 5.1 Copy Files 
+* Once you've renamed your sound files, move them to the appropriate language folder within the  `...\vox` directory.
+* **Example:** German files go to `...\vox\de_DE`, English files go to `...\vox\en_US` (see next image below for a visual example).
 
+![Missing Figure5](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure5.png)
 
+##### 5.2 Automatic Distribution
+The script handles distributing files to sound and wav subfolders within each language folder.
+* **sound:** Files with official postfixes.
+* **wav:** Files with unofficial postfixes.
+* **Code:** The script also generates new WeiDU code files for further integration.
 
+Before proceeding, you need to edit the `Create_and_Distribute.bat` file:
+1. Use a code editor like [Notepad++](https://notepad-plus-plus.org/downloads/) to open the file.
+2. Find the section labeled `INIT Soundset File Names` (see next image below for an example).
 
+![Missing Figure6](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure6.png)
 
+3. Replace `!_DEMO` with your desired base name.
+4. For multiple base names, add additional lines following the format `Set soundsetName[x]=<base name>`, where x is the index number (1 for the second name, etc.). Refer to next image below for an example of how the configuration should look with two base names.
 
+![Missing Figure7](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure7.png)
+
+5. Find the section labeled `INIT Languages` (see next image below for an example).
+
+![Missing Figure8](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure8.png)
+
+6. Replace en_US with your desired language code. For example, use de_DE for German. If your custom voices support multiple languages, add new lines below the first one following the same format `Set languages[x]=<language code>` where x is the index number starting from 1 for the second language. 
+For example(see next image below), to add German, you would include the line `Set languages[1]=de_DE`.
+
+![Missing Figure9](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure9.png)
 
 
 
