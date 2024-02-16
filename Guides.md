@@ -417,33 +417,33 @@ Click on the flag to read the English description:
 
 
 
-## Detailed Guide (recommended)
-### What is IEEE PCVI?
-_IEEE PCVI_, short for "_Infinity Engine Enhanced Edition Player-Character-Voice-Installer_", is a system designed to install pre-recorded sound files into Infinity Engine games. However, it excludes Planescape Torment Enhanced Edition as its main character already has a unique voice. The games which are supported, are:
+## Detaillierte Anleitung (empfohlen)
+### Was ist IEEE PCVI?
+_IEEE PCVI_, ist die Abkürzung für „_Infinity Engine Enhanced Edition Player-Character-Voice-Installer_“, und ist ein System zur Installation vorab aufgezeichneter Sounddateien in Infinity Engine-Spielen. Allerdings ist die Planescape Torment Enhanced Edition ausgeschlossen, da die Hauptfigur bereits über eine einzigartige Stimme verfügt. Die unterstützten Spiele sind:
 * _BGEE_ (Baldur’s Gate Enhanced Edition)
 * _SoD_ (Siege of Dragonspear)
 * _IWDEE_ (Icewind Dale Enhanced Edition)
 * _BG2EE_ (Baldur’s Gate 2 Enhanced Edition)
 
-**Image:** Sound customization menues (BGEE2, BGEE, SoD, IWDEE)
+**Image:** Soundanpassungsmenüs (BGEE2, BGEE, SoD, IWDEE)
 ![Missing Figure1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure1.png)
 
 
 #### Key Features
-* Installs pre-made sound files for player character voices.
-* Optionally scans "_dialog.tlk_" with the installed soundset and automatically repairs any incompatible "_strref_" entries, ensuring seamless integration with the selected voice pack.
-* Serves as a template for creating custom player character voice sets.
-* Requires minimal coding knowledge
+* Installiert vorgefertigte Sounddateien für die Stimmen der Spielercharaktere.
+* Scannt (optional) „_dialog.tlk_“ mit dem installierten Soundset und repariert automatisch alle inkompatiblen „_strref_“-Einträge, um eine nahtlose Integration mit dem ausgewählten Sprachpaket sicherzustellen.
+* Dient als Template zum Erstellen benutzerdefinierter Stimmensätze für Spielercharaktere.
+* Erfordert minimale/kaum Programmierkenntnisse
 
 
-#### Supported Soundslots
-_IEEE PCVI_ mainly targets soundslots used by the original Infinity Engine games in their selectable voice sets within the character customization menu.
+#### Unterstützte Soundslots
+_IEEE PCVI_ zielt hauptsächlich auf Soundslots ab, die von den ursprünglichen Infinity Engine-Spielen in ihren auswählbaren Stimmensätzen im Charakteranpassungsmenü verwendet werden.
 
-It uses the [unofficial soundset convention](https://www.gibberlings3.net/forums/topic/34560-adding-soundsets-to-the-ees-using-the-ee-soundset-tool/) for advanced sound slots, ensuring compatibility with sound files developed under this standard.
+Es verwendet die [inoffizielle Soundset-Konvention](https://www.gibberlings3.net/forums/topic/34560-adding-soundsets-to-the-ees-using-the-ee-soundset-tool/) für erweiterte Sound-Slots und gewährleistet so die Kompatibilität mit Sounddateien, die nach diesem Standard entwickelt wurden.
 
-If you are interested installing more voice lines for the player character, an alternative system is the [soundset installation tool](https://github.com/Gibberlings3/EE_soundset_tool).
+Wenn Sie daran interessiert sind, erweiterte Soundsets für den Spielercharakter zu installieren, ist das [Soundset-Installationstool](https://github.com/Gibberlings3/EE_soundset_tool) ein alternatives System.
 
-The supported sound slots as a list for the individual games are marked with postfix and their meaning can be found in the “_**guides**_” folder or online:
+Die IEEE PCVI unterstützten Soundslots als Liste für die einzelnen Spiele sind mit Postfix gekennzeichnet und deren Bedeutung finden Sie im Ordner „_guides_“ oder online:
 
 | Postfixes  ||
 | ---------- |-|
@@ -475,48 +475,48 @@ The supported sound slots as a list for the individual games are marked with pos
 * [BG2:EE (Baldur's Gate 2:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf)
 * [IWD:EE (Icewind Dale:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf)
 
-### How to use IEEE PCVI
-#### 1. Download
-* Get the [latest version](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/releases) of the installer. (See example in next image below)
-* You'll find it as a file named `IEEE-Player-Character-Voice-Installer--<version>.zip`.
+### So verwenden Sie IEEE PCVI
+#### 1. Herunterladen
+* Holen Sie sich [die neueste Version](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/releases) des Installationsprogramms (siehe Beispiel in Bild unten)
+* Sie finden es als Datei mit dem Namen `IEEE-Player-Character-Voice-Installer--<version>.zip`.
 
 ![Missing Figure2](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure2.png)
 
 
-#### 2. Unzip
-* Extract the contents of the zip file.
-* Inside, you'll find a folder with the same name as the zip file (as an example, see next image below).
+#### 2. Entpacken
+* Extrahieren Sie den Inhalt der ZIP-Datei.
+* Darin finden Sie einen Ordner mit demselben Namen wie die ZIP-Datei (siehe Abb3 als Beispiel).
 
 ![Missing Figure3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure3.png)
 
-#### 3. Verify Contents
-* Open the extracted folder. It should at least contain the files shown in next image below. These are the most important ones as IEEE PCVI would not function properly without them. If there are additional files and folders not shown in next image below, they were most likely added later and should not affect functionality. It should be safe to delete these added files and folders.
+#### 3. Inhalt überprüfen
+* Öffnen Sie den extrahierten Ordner. Es sollte mindestens die in im unteren Bild gezeigten Dateien enthalten. Dies sind die wichtigsten, da _IEEE PCVI_ ohne sie nicht ordnungsgemäß funktionieren würde. Wenn es zusätzliche Dateien und Ordner gibt, die im unteren Bild nicht angezeigt werden, wurden diese höchstwahrscheinlich später hinzugefügt und sollten die Funktionalität nicht beeinträchtigen. Es sollte sicher sein, diese hinzugefügten Dateien und Ordner zu löschen.
 
 ![Missing Figure4](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure4.png)
 
-#### 4. Renaming Character Voice Sound Files
-To customize voice sound files, you'll need to rename them using a base name and a postfix.
+#### 4. Umbenennen von Charakter-Sprachsounddateien
+Um Sprachsounddateien anzupassen, müssen Sie sie mit einem Basisnamen und einem Postfix umbenennen.
 
-##### 4.1 Base Name
-* Choose a unique base name (maximum 6 characters) for each selectable voice in the game's sound customization menu.
-* **Example:** `!_DEMO` for the custom character voice.
+##### 4.1 Basisname
+* Wählen Sie im Soundanpassungsmenü des Spiels für jede auswählbare Stimme einen eindeutigen Basisnamen (maximal 6 Zeichen).
+* **Beispiel:** `!_DEMO` für die benutzerdefinierte Charakterstimme.
 
 ##### 4.2 Postfix
-* Add a postfix to the base name to define specific sound files.
-* **Example:** `!_DEMOb` for the sound played when selecting the custom character as party leader.
+* Fügen Sie dem Basisnamen ein Postfix hinzu, um bestimmte Sounddateien zu definieren.
+* **Beispiel:** `!_DEMOb` für den Sound, der abgespielt wird, wenn der benutzerdefinierte Charakter als Gruppenanführer ausgewählt wird.
 
-**Naming Rules:**
-Base names cannot be subsets of other base names. Here follows an example:
+**Benennungsregeln**
+Basisnamen können keine Teilmengen anderer Basisnamen sein. Hier folgen Beispiele:
 
 Basename 1 | Basename 2 | Condition
 ---------- | ---------- | ---------
-!_DEMO     | !_D        | Not Allowed, !_D is a subset of !_DEMO
-!_DEMO     | !_DU       | Allowed !_DU is not a subset of !_DEMO
+!_DEMO     | !_D        | Nicht zulässig, !_D ist eine Teilmenge von !_DEMO
+!_DEMO     | !_DU       | Zulässig, !_DU ist keine Teilmenge von !_DEMO
 
-The reason for this restriction is to prevent [duplication](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1#issuecomment-1774173620) in the game's sound customization menu.
+Der Grund für diese Einschränkung besteht darin, [Duplikate](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1#issuecomment-1774173620) im Soundanpassungsmenü des Spiels zu verhindern.
 
-#### 5. Moving and Organizing Sound Files
-##### 5.1 Copy Files 
+#### 5. Sounddateien verschieben und organisieren
+##### 5.1 Dateien kopiere 
 * Once you've renamed your sound files, move them to the appropriate language folder within the  `...\vox` directory.
 * **Example:** German files go to `...\vox\de_DE`, English files go to `...\vox\en_US` (see next image below for a visual example).
 
