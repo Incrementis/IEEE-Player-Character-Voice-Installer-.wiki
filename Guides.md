@@ -35,7 +35,7 @@ Klicke Sie auf die Flagge, um die deutsche Beschreibung zu lesen:
 
 3. **Save:** Save changes to InitAllSlotNumbers.tpa.
        
-4. **Edit `!_moduleNames.tra:`** In the same folders, change @1=~Mod-Name~ in 
+4. **Edit `!_moduleNames.tra`:** In the same folders, change @1=~Mod-Name~ in 
 !_moduleNames.tra to your chosen mod name (e.g., @1=~My_Voice_Collection~). Save the file.
 5. **Save:** Save changes to !_moduleNames.tra.
 
