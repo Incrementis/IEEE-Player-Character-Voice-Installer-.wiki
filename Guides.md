@@ -72,12 +72,12 @@ Klicke Sie auf die Flagge, um die deutsche Beschreibung zu lesen:
 ## Detailed Guide (recommended)
 ### What is IEEE PCVI?
 _IEEE PCVI_, short for "_Infinity Engine Enhanced Edition Player-Character-Voice-Installer_", is a system designed to install pre-recorded sound files into Infinity Engine games. However, it excludes Planescape Torment Enhanced Edition as its main character already has a unique voice. The games which are supported, are:
-    • BGEE (Baldur’s Gate Enhanced Edition)
-    • SoD (Siege of Dragonspear)
-    • IWDEE (Icewind Dale Enhanced Edition)
-    • BG2EE (Baldur’s Gate 2 Enhanced Edition)
+* _BGEE_ (Baldur’s Gate Enhanced Edition)
+* _SoD_ (Siege of Dragonspear)
+* _IWDEE_ (Icewind Dale Enhanced Edition)
+* _BG2EE_ (Baldur’s Gate 2 Enhanced Edition)
 
-**Image shows:** Sound customization menues (BGEE2, BGEE, SoD, IWDEE)
+**Image:** Sound customization menues (BGEE2, BGEE, SoD, IWDEE)
 ![Missing Figure1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure1.png)
 
 
