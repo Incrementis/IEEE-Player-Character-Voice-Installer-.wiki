@@ -57,7 +57,7 @@ Klicke Sie auf die Flagge, um die deutsche Beschreibung zu lesen:
 
 6. **Delete Unneeded Files:** Delete the following files:
 * `Create_and_Distribute.bat`
-   * `You can delete this file.txt` in: 
+* `You can delete this file.txt` in: 
    * ...\vox\en_US\wav
    * ...\vox\en_US\sound
    * ...\vox\de_DE\wav
