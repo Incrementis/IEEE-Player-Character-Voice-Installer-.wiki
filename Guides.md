@@ -279,6 +279,25 @@ See next image below for language areas(e.g., delete A or B or keep them both).
 14. Save changes to `setup-Your_Mod_Name.tp2`.
 
 
+#### 7. Finalizing the Mod
+1. Rename `setup-Your_Mod_Name.tp2` to your chosen mod name 
+
+2. (e.g. `setup-My_Custom_Voices.tp2`).
+
+3.  Rename the `IEEE-Player-Character-Voice-Installer-<version>` folder to your desired mod name.
+
+4.  Rename `setup-Your_Mod_Name.exe` to a fitting name (e.g., `setup-My_Custom_Voices.exe`).
+
+5.  Delete the following files:
+* `Create_and_Distribute.bat`
+* `You can delete this file.txt` in: 
+  * ...\vox\en_US\wav
+  * ...\vox\en_US\sound
+  * ...\vox\de_DE\wav
+  * ...\vox\de_DE\sound
+* `README.md`
+* You can delete every file in the guide folder and replace it with your own guide(s) 
+
 
 ***
 Click on the flag to read the English description: 
