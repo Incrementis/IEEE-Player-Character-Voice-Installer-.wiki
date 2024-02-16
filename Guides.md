@@ -88,8 +88,44 @@ _IEEE PCVI_, short for "_Infinity Engine Enhanced Edition Player-Character-Voice
 * Requires minimal coding knowledge
 
 
+### Supported Soundslots
+_IEEE PCVI_ mainly targets soundslots used by the original Infinity Engine games in their selectable voice sets within the character customization menu.
+
+It uses the [unofficial soundset convention](https://www.gibberlings3.net/forums/topic/34560-adding-soundsets-to-the-ees-using-the-ee-soundset-tool/) for advanced sound slots, ensuring compatibility with sound files developed under this standard.
+
+If you are interested installing more voice lines for the player character, an alternative system is the [soundset installation tool](https://github.com/Gibberlings3/EE_soundset_tool).
+
+The supported sound slots as a list for the individual games are marked with postfix and their meaning can be found in the “_**guides**_” folder or online:
+
+| Postfixes  ||
+| ---------- |-|
+|b           | l_
+|c           | i
+|d           | j
+|a           | k
+|8           | 0_
+|9           | 1_
+|g_          | 2_
+|h_          | 3_
+|l           | W
+|m           | z
+|e           | 1
+|n           | 2
+|o           | 3
+|p           | 4
+|q           | 5
+|r           | 6
+|f           | 7
+|g           | s
+|h           | t
+|0           | u
+|k_          | v
 
 
+* [BG:EE (Baldur's Gate:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf)
+* [SoD (Siege of Dragonspear)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf)
+* [BG2:EE (Baldur's Gate 2:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf)
+* [IWD:EE (Icewind Dale:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf)
 
 ***
 Click on the flag to read the English description: 
