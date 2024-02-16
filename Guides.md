@@ -250,7 +250,7 @@ For example(see next image below), to add German, you would include the line `Se
 [SoD](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf), 
 [IWDEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf), 
 [BG2EE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf)) 
-or the postfix tables in the guide folder for more information about sound files.
+or the postfix tables in the `guide` folder for more information about sound files.
 
 8. Save changes to `!_moduleNames.tra`.
 
@@ -579,68 +579,66 @@ Um beispielsweise Deutsch hinzuzufügen (siehe Bild unten), würden Sie die Zeil
 12. Speichern Sie die Änderungen an `Create_and_Distribute.bat`.
 
 
-#### 6. Building the Mod
-##### 6.1 Generate WeiDU Code and Edit Voice Prompts
-1. Double-click `Create_and_Distribute.bat` to process sound files and generate WeiDU code.
+#### 6. Die Mod bauen
+##### 6.1 Generieren Sie WeiDU-Code und bearbeiten Sie Sprachansagen
+1. Doppelklicken Sie auf `Create_and_Distribute.bat`, um Sounddateien in die passende Ordner zu verteilen und WeiDU-Code zu generieren.
 
-2. Depending on your script configuration, you'll find two `.tpa` files(see next image below) in the relevant language folder (e.g., `de_DE` or `en_US`).
+2. Abhängig von Ihrer Skriptkonfiguration finden Sie zwei `.tpa`-Dateien (siehe Bild unten) im entsprechenden Sprachordner (z. B. `de_DE` oder `en_US`).
 
 ![Missing Figure13](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure13.png)
 
-3. Open `InitAllSlotNumbers.tpa` with a code editor like Notepad++. (Next image below shows an example of its content.)
+3. Öffnen Sie `InitAllSlotNumbers.tpa` mit einem Code-Editor wie Notepad++. (Bild unten zeigt ein Beispiel für den Inhalt.)
 
 ![Missing Figure14](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure14.png)
 
-4. For each line containing `~TODO~`, enter the text you want your custom voice to speak. For example, replace `OUTER_SPRINT ~Texts0~ ~Yes, I will do as you say!~` with your desired phrase.
+4. Geben Sie für jede Zeile, die `~TODO~` enthält, den Text ein, den Ihre benutzerdefinierte Stimme sprechen soll. Ersetzen Sie beispielsweise `OUTER_SPRINT ~Texts0~ ~OK, wie Ihr wollt.~` durch die gewünschte Phrase.
 
-5. Look for comments starting with `//...` to understand what kind of text is expected for each line. These comments often mention the sound file name (including base name and postfix) and provide context (e.g., "**Selected 1**").
+5. Suchen Sie nach Kommentaren, die mit `//...` beginnen, um zu verstehen, welche Art von Text für jede Zeile erwartet wird. In diesen Kommentaren wird häufig der Name der Sounddatei (einschließlich Basisname und Postfix) erwähnt und der Kontext angegeben (z. B. „**Ausgewählt 1**“).
 
-6. If you have sound files for more than one language, repeat steps 3-5 for each generated `InitAllSlotNumbers.tpa` file in the respective language folder.
+6. Wenn Sie Sounddateien für mehr als eine Sprache haben, wiederholen Sie die Schritte 3–5 für jede generierte `InitAllSlotNumbers.tpa`-Datei im entsprechenden Sprachordner.
 
-7. Refer to the provided links ( 
+7. Weitere Informationen zu Sounddateien finden Sie unter den bereitgestellten Links ( 
 [BGEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf), 
 [SoD](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf), 
 [IWDEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf), 
 [BG2EE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf)) 
-or the postfix tables in the guide folder for more information about sound files.
+oder in den Postfix-Tabellen im `guide` Ordner.
 
-8. Save changes to `!_moduleNames.tra`.
+8. Änderungen an `!_moduleNames.tra` speichern.
 
-9. In the same folders, change `@1=~Mod-Name~` in `!_moduleNames.tra` to your chosen mod name (e.g., `@1=~My_Voice_Collection~`). Next image below shows the path and the files content.
+9. Ändern Sie in denselben Ordnern `@1=~Mod-Name~` in `!_moduleNames.tra` zu Ihrem gewählten Mod-Namen (z. B. `@1=~Meine_Stimmen_Kollektion~`). Das untere Bild zeigt den Pfad und den Dateiinhalt.
 
 ![Missing Figure15](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure15.png)
 
-10. Save changes to `!_moduleNames.tra`.
+10. Änderungen an `!_moduleNames.tra` speichern.
 
-11. Open `setup-Your_Mod_Name.tp2` in a text editor.
+11. Öffnen Sie `setup-Your_Mod_Name.tp2` in einem Texteditor.
 
-12. Edit the `Information` section with your desired mod details(See next image below).
+12. Bearbeiten Sie den Abschnitt `Informationen` mit den gewünschten Mod-Details.
 
 ![Missing Figure16](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure16.png)
 
-* _A:_ This is the mod name. A backup is saved here.
-* _B:_ Your name and contact details come here
-* _C:_ The version number of your mod
+* _A:_ Dies ist der Modname. Hier wird ein Backup gespeichert.
+* _B:_ Hier tragen Sie Ihren Namen und Ihre Kontaktdaten ein.
+* _C:_ Die Versionsnummer deines Mods
 
-13. If offering only one language, delete the unused `Languages` area. 
-Keep all the ones you need if offering multiple languages. 
-See next image below for language areas(e.g., delete A or B or keep them both).
+13. Wenn Sie nur eine Sprache anbieten, löschen Sie den nicht genutzten Bereich `Languages`. 
+Behalten Sie alles, was Sie benötigen, wenn Sie mehrere Sprachen anbieten. 
+Siehe Bild unten für Sprachbereiche (z. B. A oder B löschen oder beide beibehalten).
 
 ![Missing Figure17](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure17.png)
 
-14. Save changes to `setup-Your_Mod_Name.tp2`.
+14. Speichern Sie die Änderungen in setup-Your_Mod_Name.tp2.
 
 
-#### 7. Finalizing the Mod
-1. Rename `setup-Your_Mod_Name.tp2` to your chosen mod name 
+#### 7. Finalisierung des Mods
+1. Benennen Sie `setup-Your_Mod_Name.tp2` in den von Ihnen gewählten Mod-Namen um (z. B. `setup-My_Custom_Voices.tp2`).
 
-2. (e.g. `setup-My_Custom_Voices.tp2`).
+2. Benennen Sie den Ordner `IEEE-Player-Character-Voice-Installer-<version>` in den gewünschten Mod-Namen um.
 
-3.  Rename the `IEEE-Player-Character-Voice-Installer-<version>` folder to your desired mod name.
+3. Benennen Sie `setup-Ihr_Mod_Name.exe` in einen passenden Namen um (z. B. `setup-My_Custom_Voices.exe`).
 
-4.  Rename `setup-Your_Mod_Name.exe` to a fitting name (e.g., `setup-My_Custom_Voices.exe`).
-
-5.  Delete the following files:
+4.  Delete the following files:
 * `Create_and_Distribute.bat`
 * `You can delete this file.txt` in: 
   * ...\vox\en_US\wav
@@ -648,32 +646,32 @@ See next image below for language areas(e.g., delete A or B or keep them both).
   * ...\vox\de_DE\wav
   * ...\vox\de_DE\sound
 * `README.md`
-* You can delete every file in the guide folder and replace it with your own guide(s) 
+* Sie können jede Datei im `guide`-Ordner löschen und durch Ihre eigenen Dokumente ersetzen.
 
-#### 8. Testing your Mod
-##### 8.1 Installing Your Mod
-* Move your entire mod folder (example in next image below) into your main game directory.
-* Locate the file named `setup-Your_Mod_Name.exe` inside your copied mod folder (e.g., renamed in next image below to `setup-Demo_SoD.exe`). Copy this file directly into your main game directory and then run it. This will initiate the mod installation.
+#### 8. Testen Sie Ihre Mod
+##### 8.1 Modinstallation
+* Verschieben Sie Ihren gesamten Mod-Ordner (Beispiel in Bild unten) in Ihr Hauptspielverzeichnis.
+* Suchen Sie die Datei namens `setup-Ihr_Mod_Name.exe` in Ihrem kopierten Mod-Ordner (z. B. in Bild unten umbenannt in `setup-Demo_SoD.exe`). Kopieren Sie diese Datei direkt in Ihr Hauptspielverzeichnis und führen Sie sie dann aus. Dadurch wird die Mod-Installation gestartet.
 
 ![Missing Figure18](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure18.png)
 
-##### 8.2 TLK Repair (Optional)
-This step is only required if you've manually edited text in `InitAllSlotNumbers.tpa` outside of this guide (e.g., correcting typos). Skip it for your first installation (see example in next image below).
+##### 8.2 TLK-Reparatur (optional)
+Dieser Schritt ist nur erforderlich, wenn Sie Text in `InitAllSlotNumbers.tpa` außerhalb dieser Anleitung manuell bearbeitet haben (z. B. durch das Korrigieren von Tippfehlern, aber mehr dazu später). Überspringen Sie es bei Ihrer ersten Installation (siehe Beispiel in Bild unten).
 
-**Image:** _Press „n“ for not to repair_
+**Image:** _Drücken Sie „n“, um keine Reparatur durchzuführen_
 
 ![Missing Figure19](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure19.png)
 
 
-##### 8.3 When to Apply TLK Repair
-* You finished your mod and distributed it (e.g., on GitHub).
-* You later realize text needs fixing in InitAllSlotNumbers.tpa due to accidental changes.
+##### 8.3 Wann sollte TLK Reperatur angewendet werden?
+* Sie haben Ihre Mod fertiggestellt und auf einer Platform hochgeladen(z. B. auf GitHub).
+* Später stellen Sie fest, dass der Text in InitAllSlotNumbers.tpa aufgrund versehentlicher Änderungen korrigiert werden muss.
 
-Applying `TLK Repair` will ONLY repair relevant text in your game's `dialog.tlk` file that matches your mod's sound file names. This prevents accidental changes and keeps `dialog.tlk` lean.
+Durch die Anwendung von `TLK Repair` wird NUR relevanter Text in der Datei `dialog.tlk` Ihres Spiels repariert, der mit den Sounddateinamen Ihres Mods übereinstimmt. Dies verhindert versehentliche Änderungen und hält `dialog.tlk` schlank.
 
-**Note:** Repairing a large `dialog.tlk` can take time. Expect longer times for bigger mods. (E.g., on my machine, repairing a MegaMod-sized `dialog.tlk` with nearly 700,000 entries took 3 minutes 40 seconds. 700,000 entries is seven times the size of BG2EE `dialog.tlk` entries..)
+**Anmerkung:** Das Reparieren einer großen dialog.tlk kann einige Zeit dauern. Erwarten Sie längere Zeiten für größere Mods. (Beispielsweise dauerte die Reparatur einer dialog.tlk in MegaMod-Größe mit fast 700.000 Einträgen auf meinem Rechner 3 Minuten und 40 Sekunden. 700.000 Einträge sind siebenmal so groß wie BG2EE-`dialog.tlk`-Einträge.)
 
-**_My System Specs (for reference):_**
+**_Meine Systemspezifikationen (als Referenz)::_**
 
 **WeiDU:** Version 24900
 
@@ -685,4 +683,4 @@ Applying `TLK Repair` will ONLY repair relevant text in your game's `dialog.tlk`
 
 **RAM:** 16 GB
 
-**Congratulations!  You've reached the end of this guide.**
+**Glückwunsch! Sie haben das Ende dieser Anleitung erreicht.**
