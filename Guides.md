@@ -81,14 +81,14 @@ _IEEE PCVI_, short for "_Infinity Engine Enhanced Edition Player-Character-Voice
 ![Missing Figure1](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure1.png)
 
 
-### Key Features
+#### Key Features
 * Installs pre-made sound files for player character voices.
 * Optionally scans "_dialog.tlk_" with the installed soundset and automatically repairs any incompatible "_strref_" entries, ensuring seamless integration with the selected voice pack.
 * Serves as a template for creating custom player character voice sets.
 * Requires minimal coding knowledge
 
 
-### Supported Soundslots
+#### Supported Soundslots
 _IEEE PCVI_ mainly targets soundslots used by the original Infinity Engine games in their selectable voice sets within the character customization menu.
 
 It uses the [unofficial soundset convention](https://www.gibberlings3.net/forums/topic/34560-adding-soundsets-to-the-ees-using-the-ee-soundset-tool/) for advanced sound slots, ensuring compatibility with sound files developed under this standard.
@@ -126,6 +126,29 @@ The supported sound slots as a list for the individual games are marked with pos
 * [SoD (Siege of Dragonspear)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf)
 * [BG2:EE (Baldur's Gate 2:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf)
 * [IWD:EE (Icewind Dale:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf)
+
+### How to use IEEE PCVI
+#### 1. Download
+* Get the [latest version](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/releases) of the installer. (See example in next image below)
+* You'll find it as a file named `IEEE-Player-Character-Voice-Installer--<version>.zip`.
+
+![Missing Figure2](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure2.png)
+
+
+#### 2. Unzip
+* Extract the contents of the zip file.
+* Inside, you'll find a folder with the same name as the zip file (as an example, see next image below).
+
+![Missing Figure3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure3.png)
+
+#### 3. Verify Contents
+* Open the extracted folder. It should at least contain the files shown in next image below. These are the most important ones as IEEE PCVI would not function properly without them. If there are additional files and folders not shown in next image below, they were most likely added later and should not affect functionality. It should be safe to delete these added files and folders.
+
+![Missing Figure4](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure4.png)
+
+
+
+
 
 ***
 Click on the flag to read the English description: 
