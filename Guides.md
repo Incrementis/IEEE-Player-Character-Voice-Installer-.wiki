@@ -313,6 +313,24 @@ This step is only required if you've manually edited text in `InitAllSlotNumbers
 ![Missing Figure19](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure19.png)
 
 
+##### 8.3 When to Apply TLK Repair
+* You finished your mod and distributed it (e.g., on GitHub).
+* You later realize text needs fixing in InitAllSlotNumbers.tpa due to accidental changes.
+
+Applying `TLK Repair` will ONLY repair relevant text in your game's `dialog.tlk` file that matches your mod's sound file names. This prevents accidental changes and keeps `dialog.tlk` lean.
+
+**Note:** Repairing a large `dialog.tlk` can take time. Expect longer times for bigger mods. (E.g., on my machine, repairing a MegaMod-sized `dialog.tlk` with nearly 700,000 entries took 3 minutes 40 seconds. 700,000 entries is seven times the size of BG2EE `dialog.tlk` entries..)
+
+**_My System Specs (for reference):_**
+**WeiDU:** Version 24900
+**Operating System:** Microsoft Windows 11 Home
+**System Manufacturer:** Acer
+**Processor:** 12th Gen Intel(R) Core(TM) i7-12700F
+**RAM:** 16 GB
+
+**Congratulations!  You've reached the end of this guide.**
+
+
 
 
 ***
