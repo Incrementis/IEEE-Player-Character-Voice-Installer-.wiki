@@ -31,7 +31,7 @@ Klicke Sie auf die Flagge, um die deutsche Beschreibung zu lesen:
 **Building the Mod:**
 1. **Run Script:** Double-click Create_and_Distribute.bat to process sound files and generate WeiDU code.
 
-2. **Edit** `InitAllSlotNumbers.tpa:`** In relevant language folders (e.g., IEEE-Player-Character-Voice-Installer-<version>\de_DE), replace TODOs in InitAllSlotNumbers.tpa with sound file descriptions according to the comments. Save the file.
+2. **Edit** `InitAllSlotNumbers.tpa`:** In relevant language folders (e.g., IEEE-Player-Character-Voice-Installer-<version>\de_DE), replace TODOs in InitAllSlotNumbers.tpa with sound file descriptions according to the comments. Save the file.
 
 3. **Save:** Save changes to InitAllSlotNumbers.tpa.
        
