@@ -228,6 +228,56 @@ For example(see next image below), to add German, you would include the line `Se
 
 
 #### 6. Building the Mod
+##### 6.1 Generate WeiDU Code and Edit Voice Prompts
+1. Double-click `Create_and_Distribute.bat` to process sound files and generate WeiDU code.
+
+2. Depending on your script configuration, you'll find two `.tpa` files(see next image below) in the relevant language folder (e.g., `de_DE` or `en_US`).
+
+![Missing Figure13](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure13.png)
+
+3. Open `InitAllSlotNumbers.tpa` with a code editor like Notepad++. (Next image below shows an example of its content.)
+
+![Missing Figure14](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure14.png)
+
+4. For each line containing `~TODO~`, enter the text you want your custom voice to speak. For example, replace `OUTER_SPRINT ~Texts0~ ~Yes, I will do as you say!~` with your desired phrase.
+
+5. Look for comments starting with `//...` to understand what kind of text is expected for each line. These comments often mention the sound file name (including base name and postfix) and provide context (e.g., "**Selected 1**").
+
+6. If you have sound files for more than one language, repeat steps 3-5 for each generated `InitAllSlotNumbers.tpa` file in the respective language folder.
+
+7. Refer to the provided links ( 
+[BGEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf), 
+[SoD](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf), 
+[IWDEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf), 
+[BG2EE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf)) 
+or the postfix tables in the guide folder for more information about sound files.
+
+8. Save changes to `!_moduleNames.tra`.
+
+9. In the same folders, change `@1=~Mod-Name~` in `!_moduleNames.tra` to your chosen mod name (e.g., `@1=~My_Voice_Collection~`). Next image below shows the path and the files content.
+
+![Missing Figure15](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure15.png)
+
+10. Save changes to `!_moduleNames.tra`.
+
+11. Open `setup-Your_Mod_Name.tp2` in a text editor.
+
+12. Edit the `Information` section with your desired mod details(See next image below).
+
+![Missing Figure16](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure16.png)
+
+* _A:_ This is the mod name. A backup is saved here.
+* _B:_ Your name and contact details come here
+* _C:_ The version number of your mod
+
+13. If offering only one language, delete the unused `Languages` area. 
+Keep all the ones you need if offering multiple languages. 
+See next image below for language areas(e.g., delete A or B or keep them both).
+
+![Missing Figure17](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure17.png)
+
+14. Save changes to `setup-Your_Mod_Name.tp2`.
+
 
 
 ***
