@@ -350,7 +350,7 @@ Click on the flag to read the English description:
 [🇬🇧](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#english-)
 
 
-# Deutsch 🇩🇪 STILL IN WORK! NOCH IN ARBEIT!
+# Deutsch 🇩🇪
 ## Kurzanleitung (nicht empfohlen)
 1. **Herunterladen:** Holen Sie sich die [neueste Version](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/releases) von IEEE PCVI.
 
