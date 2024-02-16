@@ -200,8 +200,34 @@ For example(see next image below), to add German, you would include the line `Se
 
 ![Missing Figure9](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure9.png)
 
+7. Refer to the `README.md` file or [online resources](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/blob/main/README.md) for a list of supported languages.
+
+8. Find the section labeled `INIT Soundset Custom Names` (see next image below for an example).
+
+![Missing Figure10](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure10.png)
+
+9. This section explains how to define the names displayed for your custom voices in the character customization menu (see next image below for an example with two voices).
+
+![Missing Figure11](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure11.png)
+
+10. Use the following format to set custom voice names for each language:
+
+`Set <language code>[x]=<custom voice name>`
+* `<language code>`: Replace with the appropriate code (e.g., `en_US` for English, `de_DE` for German).
+* `x`: The index value representing the voice number in the menu (0 for the first, 1 for the second, etc.).
+* `<custom voice name>`: The desired name for the voice in that language.
+
+11. Refer to next image below for an example of how to configure names for two custom voices in both English and German.
+
+![Missing Figure12](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure12.png)
+
+* The index value x starts at 0 and increments by 1 for each voice within a language.
+* Ensure the number of voice names matches the number of custom voices you have created.
+
+12. Save changes to `Create_and_Distribute.bat`.
 
 
+#### 6. Building the Mod
 
 
 ***
