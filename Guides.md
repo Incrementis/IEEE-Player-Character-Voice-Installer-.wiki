@@ -146,6 +146,34 @@ The supported sound slots as a list for the individual games are marked with pos
 
 ![Missing Figure4](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure4.png)
 
+#### 4. Renaming Character Voice Sound Files
+To customize voice sound files, you'll need to rename them using a base name and a postfix.
+
+##### 4.1 Base Name
+* Choose a unique base name (maximum 6 characters) for each selectable voice in the game's sound customization menu.
+* **Example:** `!_DEMO` for the custom character voice.
+
+##### 4.2 Postfix
+* Add a postfix to the base name to define specific sound files.
+* **Example:** `!_DEMOb` for the sound played when selecting the custom character as party leader.
+
+**Naming Rules:**
+Base names cannot be subsets of other base names. Here follows an example:
+
+Basename 1 | Basename 2 | Condition
+---------- | ---------- | ---------
+!_DEMO     | !_D        | Not Allowed, !_D is a subset of !_DEMO
+!_DEMO     | !_DU       | Allowed !_DU is not a subset of !_DEMO
+
+The reason for this restriction is to prevent [duplication](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/1#issuecomment-1774173620) in the game's sound customization menu.
+
+
+
+
+
+
+
+
 
 
 
