@@ -315,7 +315,7 @@ This step is only required if you've manually edited text in `InitAllSlotNumbers
 
 ##### 8.3 When to Apply TLK Repair
 * You finished your mod and distributed it (e.g., on GitHub).
-* You later realize text needs fixing in InitAllSlotNumbers.tpa due to accidental changes.
+You later realize text needs fixing in `InitAllSlotNumbers.tpa` due to accidental changes.
 
 Applying `TLK Repair` will ONLY repair relevant text in your game's `dialog.tlk` file that matches your mod's sound file names. This prevents accidental changes and keeps `dialog.tlk` lean.
 
@@ -665,7 +665,7 @@ Dieser Schritt ist nur erforderlich, wenn Sie Text in `InitAllSlotNumbers.tpa` a
 
 ##### 8.3 Wann sollte TLK Reperatur angewendet werden?
 * Sie haben Ihre Mod fertiggestellt und auf einer Platform hochgeladen(z. B. auf GitHub).
-* Später stellen Sie fest, dass der Text in InitAllSlotNumbers.tpa aufgrund versehentlicher Änderungen korrigiert werden muss.
+Später stellen Sie fest, dass der Text in `InitAllSlotNumbers.tpa` aufgrund versehentlicher Änderungen korrigiert werden muss.
 
 Durch die Anwendung von `TLK Repair` wird NUR relevanter Text in der Datei `dialog.tlk` Ihres Spiels repariert, der mit den Sounddateinamen Ihres Mods übereinstimmt. Dies verhindert versehentliche Änderungen und hält `dialog.tlk` schlank.
 
