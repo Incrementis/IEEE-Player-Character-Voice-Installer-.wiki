@@ -306,7 +306,7 @@ See next image below for language areas(e.g., delete A or B or keep them both).
 ![Missing Figure18](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure18.png)
 
 ##### 8.2 TLK Repair (Optional)
-This step is only required if you've manually edited text in `InitAllSlotNumbers.tpa` outside of this guide (e.g., correcting typos). Skip it for your first installation (see example in next image below).
+This step is only required if you've manually edited text in `InitVoxArrays.tpa` outside of this guide (e.g., correcting typos). Skip it for your first installation (see example in next image below).
 
 **Image:** _Press „n“ for not to repair_
 
@@ -315,7 +315,7 @@ This step is only required if you've manually edited text in `InitAllSlotNumbers
 
 ##### 8.3 When to Apply TLK Repair
 * You finished your mod and distributed it (e.g., on GitHub).
-You later realize text needs fixing in `InitAllSlotNumbers.tpa` due to accidental changes.
+You later realize text needs fixing in `InitVoxArrays.tpa` due to accidental changes.
 
 Applying `TLK Repair` will ONLY repair relevant text in your game's `dialog.tlk` file that matches your mod's sound file names. This prevents accidental changes and keeps `dialog.tlk` lean.
 
@@ -656,7 +656,7 @@ Siehe Bild unten für Sprachbereiche (z. B. A oder B löschen oder beide beibeha
 ![Missing Figure18](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure18.png)
 
 ##### 8.2 TLK-Reparatur (optional)
-Dieser Schritt ist nur erforderlich, wenn Sie Text in `InitAllSlotNumbers.tpa` außerhalb dieser Anleitung manuell bearbeitet haben (z. B. durch das Korrigieren von Tippfehlern, aber mehr dazu später). Überspringen Sie es bei Ihrer ersten Installation (siehe Beispiel in Bild unten).
+Dieser Schritt ist nur erforderlich, wenn Sie Text in `InitVoxArrays.tpa` außerhalb dieser Anleitung manuell bearbeitet haben (z. B. durch das Korrigieren von Tippfehlern, aber mehr dazu später). Überspringen Sie es bei Ihrer ersten Installation (siehe Beispiel in Bild unten).
 
 **Image:** _Drücken Sie „n“, um keine Reparatur durchzuführen_
 
@@ -665,7 +665,7 @@ Dieser Schritt ist nur erforderlich, wenn Sie Text in `InitAllSlotNumbers.tpa` a
 
 ##### 8.3 Wann sollte TLK Reperatur angewendet werden?
 * Sie haben Ihre Mod fertiggestellt und auf einer Platform hochgeladen(z. B. auf GitHub).
-Später stellen Sie fest, dass der Text in `InitAllSlotNumbers.tpa` aufgrund versehentlicher Änderungen korrigiert werden muss.
+Später stellen Sie fest, dass der Text in `InitVoxArrays.tpa` aufgrund versehentlicher Änderungen korrigiert werden muss.
 
 Durch die Anwendung von `TLK Repair` wird NUR relevanter Text in der Datei `dialog.tlk` Ihres Spiels repariert, der mit den Sounddateinamen Ihres Mods übereinstimmt. Dies verhindert versehentliche Änderungen und hält `dialog.tlk` schlank.
 
