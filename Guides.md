@@ -638,7 +638,7 @@ Siehe Bild unten für Sprachbereiche (z. B. A oder B löschen oder beide beibeha
 
 3. Benennen Sie `setup-Ihr_Mod_Name.exe` in einen passenden Namen um (z. B. `setup-My_Custom_Voices.exe`).
 
-4.  Delete the following files:
+4.  Löschen Sie die folgenden Dateien:
 * `Create_and_Distribute.bat`
 * `You can delete this file.txt` in: 
   * ...\vox\en_US\wav
