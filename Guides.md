@@ -235,7 +235,7 @@ For example(see next image below), to add German, you would include the line `Se
 
 ![Missing Figure13](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure13.png)
 
-3. Open `InitAllSlotNumbers.tpa` with a code editor like Notepad++. (Next image below shows an example of its content.)
+3. Open `InitVoxArrays.tpa` with a code editor like Notepad++. (Next image below shows an example of its content.)
 
 ![Missing Figure14](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure14.png)
 
@@ -587,7 +587,7 @@ Um beispielsweise Deutsch hinzuzufügen (siehe Bild unten), würden Sie die Zeil
 
 ![Missing Figure13](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure13.png)
 
-3. Öffnen Sie `InitAllSlotNumbers.tpa` mit einem Code-Editor wie Notepad++. (Bild unten zeigt ein Beispiel für den Inhalt.)
+3. Öffnen Sie `InitVoxArrays.tpa` mit einem Code-Editor wie Notepad++. (Bild unten zeigt ein Beispiel für den Inhalt.)
 
 ![Missing Figure14](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure14.png)
 
