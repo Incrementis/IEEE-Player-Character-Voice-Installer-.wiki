@@ -24,7 +24,6 @@ This folder is used for callig warnings, errors and other useful checks.
 
 # Filtered CHARSND.2da Tables
 The following tables contain filtered sound sets, most of which are used in IEEE PCVI.
-Comparing the Audacity track names with the tables will make it clear which soundsets are being used.
 
 * [BG:EE (Baldur's Gate:Enhanced Edition)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf)
 * [SoD (Siege of Dragonspear)](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf)
