@@ -658,7 +658,7 @@ Siehe Bild unten für Sprachbereiche (z. B. A oder B löschen oder beide beibeha
 ##### 8.2 TLK-Reparatur (optional)
 Dieser Schritt ist nur erforderlich, wenn Sie Text in `InitVoxArrays.tpa` außerhalb dieser Anleitung manuell bearbeitet haben (z. B. durch das Korrigieren von Tippfehlern, aber mehr dazu später). Überspringen Sie es bei Ihrer ersten Installation (siehe Beispiel in Bild unten).
 
-**Image:** _Drücken Sie „n“, um keine Reparatur durchzuführen_
+**Im Bild:** _Drücken Sie „n“, um keine Reparatur durchzuführen_
 
 ![Missing Figure19](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure19.png)
 
