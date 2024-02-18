@@ -530,7 +530,7 @@ Das Skript verwaltet die Verteilung von Dateien an `sound `und `wav` Unterordner
 
 Bevor Sie fortfahren, müssen Sie die Datei `Create_and_Distribute.bat` bearbeiten:
 1. Verwenden Sie einen Code-Editor wie [Notepad++](https://notepad-plus-plus.org/downloads/) , um die Datei zu öffnen.
-2. Suchen Sie den Abschnitt mit der Bezeichnung `INIT Soundset File Name`s (siehe Abb6 für ein Beispiel).
+2. Suchen Sie den Abschnitt mit der Bezeichnung `INIT Soundset File Names` (siehe nächstes Bild für ein Beispiel).
 
 ![Missing Figure6](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure6.png)
 
