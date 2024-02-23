@@ -243,7 +243,7 @@ For example(see next image below), to add German, you would include the line `Se
 
 5. Look for comments starting with `//...` to understand what kind of text is expected for each line. These comments often mention the sound file name (including base name and postfix) and provide context (e.g., "**Selected 1**").
 
-6. If you have sound files for more than one language, repeat steps 3-5 for each generated `InitAllSlotNumbers.tpa` file in the respective language folder.
+6. If you have sound files for more than one language, repeat steps 3-5 for each generated `InitVoxArrays.tpa` file in the respective language folder.
 
 7. Refer to the provided links ( 
 [BGEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf), 
@@ -595,7 +595,7 @@ Um beispielsweise Deutsch hinzuzufügen (siehe Bild unten), würden Sie die Zeil
 
 5. Suchen Sie nach Kommentaren, die mit `//...` beginnen, um zu verstehen, welche Art von Text für jede Zeile erwartet wird. In diesen Kommentaren wird häufig der Name der Sounddatei (einschließlich Basisname und Postfix) erwähnt und der Kontext angegeben (z. B. „**Ausgewählt 1**“).
 
-6. Wenn Sie Sounddateien für mehr als eine Sprache haben, wiederholen Sie die Schritte 3–5 für jede generierte `InitAllSlotNumbers.tpa`-Datei im entsprechenden Sprachordner.
+6. Wenn Sie Sounddateien für mehr als eine Sprache haben, wiederholen Sie die Schritte 3–5 für jede generierte `InitVoxArrays.tpa`-Datei im entsprechenden Sprachordner.
 
 7. Weitere Informationen zu Sounddateien finden Sie unter den bereitgestellten Links ( 
 [BGEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf), 
