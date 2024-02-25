@@ -21,6 +21,8 @@ Generally used as header files(e.g. like in C++). This file type is used in this
 # Self-defined Folders
 ## prorietary
 This folder is used for callig warnings, errors and other useful checks. 
+## Lib
+This folder contains external WeiDU libraries.
 
 # Filtered CHARSND.2da Tables
 The following tables contain filtered sound sets, most of which are used in IEEE PCVI.
