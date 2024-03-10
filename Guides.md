@@ -431,7 +431,8 @@ _IEEE PCVI_, ist die Abkürzung für „_Infinity Engine Enhanced Edition Player
 
 
 #### Key Features
-* Installiert vorgefertigte Sounddateien für die Stimmen der Spielercharaktere.
+* Installiert vorgefertigte Sounddateien für die Stimmen der Spielercharaktere.Es ist in der
+Lage, WAV- und [OGG-Sounddateien](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/issues/6#issuecomment-1979658895) zu installieren. Dabei werden OGGDateierweiterungen in WAV-Dateierweiterungen umbenannt.
 * Scannt (optional) „_dialog.tlk_“ mit dem installierten Soundset und repariert automatisch alle inkompatiblen „_strref_“-Einträge, um eine nahtlose Integration mit dem ausgewählten Sprachpaket sicherzustellen.
 * Dient als Template zum Erstellen benutzerdefinierter Stimmensätze für Spielercharaktere.
 * Erfordert minimale/kaum Programmierkenntnisse
