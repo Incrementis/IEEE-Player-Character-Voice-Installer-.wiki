@@ -3,6 +3,7 @@
 ![DependenciesBAT.png](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/System/DependenciesBAT.png)
 ### Explanation
 * _.bat_ = Batchfile distributes into the path `.../vox/<language sound folder(s)>/sound` and it creates files into `.../<language code folder(s)>`
+* _OGG_ = Those files extension is renamed to WAV
 * _WAV_ = Those files are distributed into the folders `sound` and `wav`
 * _tpa_ = Files created by `.bat`. They contain WeiDU code.
 
