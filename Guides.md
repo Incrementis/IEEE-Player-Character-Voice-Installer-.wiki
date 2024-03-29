@@ -487,7 +487,7 @@ Die IEEE PCVI unterstützten Soundslots als Liste für die einzelnen Spiele sind
 
 #### 2. Entpacken
 * Extrahieren Sie den Inhalt der ZIP-Datei.
-* Darin finden Sie einen Ordner mit demselben Namen wie die ZIP-Datei (siehe Abb3 als Beispiel).
+* Darin finden Sie einen Ordner mit demselben Namen wie die ZIP-Datei (siehe unteres Bild als Beispiel).
 
 ![Missing Figure3](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/Images/Figure3.png)
 
