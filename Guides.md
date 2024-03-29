@@ -348,7 +348,7 @@ Applying `TLK Repair` will ONLY repair relevant text in your game's `dialog.tlk`
 ***
 Click on the flag to read the English description: 
 
-[🇬🇧](https://github.com/Incrementis/IEEE-Audacity-Savefiles-for-Player-Character-/wiki/Guides#english-)
+[🇬🇧](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/wiki/Guides#english-)
 
 
 # Deutsch 🇩🇪
