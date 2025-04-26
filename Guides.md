@@ -3,72 +3,6 @@ Klicke Sie auf die Flagge, um die deutsche Beschreibung zu lesen:
 [🇩🇪](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/wiki/Guides#deutsch-)
 
 # English 🇬🇧 
-## Quick Guide (not recommended)
-1. **Download:** Get the latest [release version ](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/releases)[of IEEE PCVI](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/releases)
-
-2. **Extract:** Unzip the file.
-
-3. **Sound Files:** Copy the sound files for your desired language (e.g., for German, copy to `IEEE-Player-Character-Voice-Installer-<version>\vox\de_DE`, for English, copy to `IEEE-Player-Character-Voice-Installer-<version>\vox\en_US`). Supported soundsets are listed here  
-[BGEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf), 
-[SoD](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf), 
-[IWDEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf), 
-[BG2EE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf) 
-(or in the detailed guide).
-
-
-**Editing `Create_and_Distribute.bat`:**
-1. **Open:** Use a text editor (e.g. [Notepad++](https://notepad-plus-plus.org/downloads/)) to open `Create_and_Distribute.bat`.
-
-2. **Base Name:** Change `Set soundsetName[0]=!_DEMO` to match the base name of your sound files (e.g., if files start with `myName<postfix>`, replace with `myName`). If you have multiple base names, add more lines like `Set soundsetName[x]=<name>`, ensuring unique and non-overlapping names (max 6 characters).
-
-3. **Language:** Change `Set languages[0]=en_US` to your desired language code (e.g., `de_DE` for German). If offering both English and German, add `Set languages[1]=de_DE` below.
-
-4. **Customization Text:** Change `Set en_US[0]=!_Demo(Complete):Female Robot` to the desired display name in the customization menu (e.g. `Set en_US[0]=MyVoice:Warrior`). Use Set `de_DE[y]` for German names (y is an index number for the array.).
- 
-5. **Save:** Save changes to `Create_and_Distribute.bat`.
-
-
-**Building the Mod:**
-1. **Run Script:** Double-click Create_and_Distribute.bat to process sound files and generate WeiDU code.
-
-2. **Edit `InitAllSlotNumbers.tpa`:** In relevant language folders (e.g., `IEEE-Player-Character-Voice-Installer-<version>\de_DE`), replace `TODOs` in `InitAllSlotNumbers.tpa` with sound file descriptions according to the comments. Save the file.
-
-3. **Save:** Save changes to `InitAllSlotNumbers.tpa`.
-       
-4. **Edit `!_moduleNames.tra`:** In the same folders, change `@1=~Mod-Name~` in 
-!_moduleNames.tra to your chosen mod name (e.g., `@1=~My_Voice_Collection~`). Save the file.
-5. **Save:** Save changes to `!_moduleNames.tra`.
-
-6. **Open:** Open `setup-Your_Mod_Name.tp2` in a text editor.
-
-7. **Information:** Edit the `Information` section with your desired mod details.
-
-8. **Language:** If offering only one language, delete the unused `Languages` area. Keep both if offering multiple languages.
-
-9. **Save:** Save changes to `setup-Your_Mod_Name.tp2`.
-
-
-**Finalizing the Mod:**
-1. **Rename:** Rename `setup-Your_Mod_Name.tp2` to your chosen mod name (e.g. `setup-My_Custom_Voices.tp2`).
-
-2. **Rename Folder:** Rename the `IEEE-Player-Character-Voice-Installer-<version>` folder to your desired mod name.
-
-3. **Rename Executable:** Rename `setup-Your_Mod_Name.exe` to a fitting name (e.g., `setup-My_Custom_Voices.exe`).
-
-4. **Delete Unneeded Files:** Delete the following files:
-* `Create_and_Distribute.bat`
-* `You can delete this file.txt` in: 
-   * ...\vox\en_US\wav
-   * ...\vox\en_US\sound
-   * ...\vox\de_DE\wav
-   * ...\vox\de_DE\sound
-* `README.md`
-* You can delete every file in the `guide` folder and replace it with your own guide(s) 
-
-**Note:** This quick guide assumes basic familiarity with modding tools and concepts, particularly the WeiDU installer.
-
-
-
 ## Detailed Guide (recommended)
 ### What is IEEE PCVI?
 _IEEE PCVI_, short for "_Infinity Engine Enhanced Edition Player-Character-Voice-Installer_", is a system designed to install pre-recorded sound files into Infinity Engine games. However, it excludes Planescape Torment Enhanced Edition as its main character already has a unique voice. The games which are supported, are:
@@ -340,83 +274,12 @@ Applying `TLK Repair` will ONLY repair relevant text in your game's `dialog.tlk`
 
 
 
-
-
-
-
-
-***
 Click on the flag to read the English description: 
 
 [🇬🇧](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/wiki/Guides#english-)
 
 
 # Deutsch 🇩🇪
-## Kurzanleitung (nicht empfohlen)
-1. **Herunterladen:** Holen Sie sich die [neueste Version](https://github.com/Incrementis/IEEE-Player-Character-Voice-Installer-/releases) von IEEE PCVI.
-
-2. **Extrahieren:** Entpacken Sie die Datei.
-
-3. **Sounddateien:** Kopieren Sie die Sounddateien für Ihre gewünschte Sprache (z. B. für Deutsch kopieren Sie nach `IEEE-Player-Character-Voice-Installer-<version>\vox\de_DE`, für Englisch kopieren Sie nach `IEEE-Player-Character-Voice- Installer-<Version>\vox\en_US`). Unterstützte Soundsets sind hier 
-[BGEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE/charsnd2DA_SLOTS.pdf), 
-[SoD](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf), 
-[IWDEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf), 
-[BG2EE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf) 
-(oder in der ausführlichen Anleitung) aufgeführt.
-
-
-**Bearbeiten von `Create_and_Distribute.bat`:**
-1. Öffnen: Verwenden Sie einen Texteditor (e.g. [Notepad++](https://notepad-plus-plus.org/downloads/)), um `Create_and_Distribute.bat` zu öffnen.
-
-2. **Basisname:** Ändern Sie `Set soundsetName[0]=!_DEMO` so, dass es mit dem Basisnamen Ihrer Sounddateien übereinstimmt (z. B. wenn Dateien mit `myName<postfix>` beginnen, ersetzen Sie sie durch `myName`). Wenn Sie mehrere Basisnamen haben, fügen Sie weitere Zeilen hinzu, z. B. `Set soundsetName[x]=<name>`, um sicherzustellen, dass die Namen eindeutig sind und sich nicht überschneiden (maximal 6 Zeichen).
-
-3. **Sprache:** Ändern Sie `language[0]=en_US` auf den gewünschten Sprachcode (z. B. `de_DE` für Deutsch). Wenn Sie sowohl Englisch als auch Deutsch anbieten, fügen Sie unten `Set language[1]=de_DE` hinzu.
-
-4. **Anpassungstext:** Ändern Sie `Set en_US[0]=!_Demo(Complete):Female Robot` auf den gewünschten Anzeigenamen im Anpassungsmenü (z. B. `Set en_US[0]=MyVoice:Warrior`). Verwenden Sie `Set de_DE[y]` für deutsche Namen (y ist eine Indexnummer für das Array.).
- 
-5. **Speichern:** Änderungen an `Create_and_Distribute.bat` speichern.
-
-
-**Den Mod bauen:**
-1. **Skript ausführen:** Doppelklicken Sie auf `Create_and_Distribute.bat`, um Sounddateien zu verteilen und WeiDU-Code zu generieren.
-
-2. **Bearbeiten Sie `InitAllSlotNumbers.tpa`:** Ersetzen Sie in relevanten Sprachordnern (z. B. `IEEE-Player-Character-Voice-Installer-<version>\de_DE`) `TODOs` in `InitAllSlotNumbers.tpa` durch Sounddateibeschreibungen gemäß den Kommentaren. Speichern Sie die Datei.
-
-3. **Speichern:** Änderungen an `InitAllSlotNumbers.tpa` speichern.
-       
-4. **Bearbeiten Sie `!_moduleNames.tra`:** Ändern Sie in denselben Ordnern `@1=~Mod-Name~` in `!_moduleNames.tra` zu Ihrem gewählten Mod-Namen (z. B. `@1=~My_Voice_Collection~`). 
-
-5. **Speichern:** Änderungen an `!_moduleNames.tra` speichern.
-
-6. **Öffnen:** Öffnen Sie `setup-Ihr_Mod_Name.tp2` in einem Texteditor.
-
-7. **Informationen:** Bearbeiten Sie den Abschnitt `Information` mit den gewünschten Mod-Details.
-
-8. **Sprache:** Wenn Sie nur eine Sprache anbieten, löschen Sie den nicht verwendeten Bereich `Languages`. Behalten Sie beide bei, wenn Sie mehrere Sprachen anbieten.
-
-9. **Speichern:** Änderungen an `setup-Your_Mod_Name.tp2` speichern.
-
-
-**Finalisierung des Mods:**
-1. **Umbenennen:** Benennen Sie `setup-Ihr_Mod_Name.tp2` in den von Ihnen gewählten Mod-Namen um (z. B. `setup-My_Custom_Voices.tp2`).
-
-2. **Ordner umbenennen:** Benennen Sie den Ordner I`EEE-Player-Character-Voice-Installer-<version>` in den gewünschten Mod-Namen um.
-
-3. **Ausführbare Datei umbenennen:** Benennen Sie `setup-Your_Mod_Name.exe` in einen passenden Namen um (z. B. `setup-My_Custom_Voices.exe`).
-
-4. **Nicht benötigte Dateien löschen** Löschen Sie die folgenden Dateien
-* `Create_and_Distribute.bat`
-* `You can delete this file.txt` in: 
-   * ...\vox\en_US\wav
-   * ...\vox\en_US\sound
-   * ...\vox\de_DE\wav
-   * ...\vox\de_DE\sound
-* `README.md`
-* Sie können jede Datei im `guide`-Ordner löschen und durch Ihre eigenen guides ersetzen
-
-**Hinweis:** Diese Kurzanleitung setzt grundlegende Vertrautheit mit Modding-Tools und -Konzepten voraus, insbesondere mit dem WeiDU-Installationsprogramm.
-
-
 
 ## Detaillierte Anleitung (empfohlen)
 ### Was ist IEEE PCVI?
