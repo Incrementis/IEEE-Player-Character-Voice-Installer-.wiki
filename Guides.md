@@ -185,7 +185,7 @@ For example(see next image below), to add German, you would include the line `Se
 [SoD](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf), 
 [IWDEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf), 
 [BG2EE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf)) 
-or the postfix tables in the `guide` folder for more information about sound files.
+or the postfix tables in the `guide` folder for more information about sound files. In addition, the following rule in [this link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/System/SoundslotDependencies.pdf) is important to understand which slot depends on which.
 
 8. Save changes to `!_moduleNames.tra`.
 
@@ -467,7 +467,7 @@ Um beispielsweise Deutsch hinzuzufügen (siehe Bild unten), würden Sie die Zeil
 [SoD](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/SoD/charsnd2DA_SLOTS.pdf), 
 [IWDEE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/IWDEE/charsnd2DA_SLOTS.pdf), 
 [BG2EE](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20ASfPC/Tables/BGEE2/charsnd2DA_SLOTS.pdf)) 
-oder in den Postfix-Tabellen im `guide` Ordner.
+oder in den Postfix-Tabellen im `guide` Ordner. Weiterhin ist die Regel im [folgendem Link](https://github.com/Incrementis/Infinity-Engine-Modding-Wiki-Content-/blob/main/IEEE%20PCVI/System/SoundslotDependencies.pdf) wichtig zu verstehen, wie und welche Soundslots voneinander abhängen.
 
 8. Änderungen an `!_moduleNames.tra` speichern.
 
